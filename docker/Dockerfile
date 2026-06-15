@@ -71,6 +71,6 @@ RUN pip install --force-reinstall numpy==1.26.4
 # Note: Build context is /project/airdd/model/molcraft/
 USER root
 COPY --chown=${_USER}:${_USER} molcraft/ /workspace/molcraft/
-COPY --chown=${_USER}:${_USER} preprocess_and_generate.py /workspace/
+COPY --chown=${_USER}:${_USER} molcraft/preprocess_and_generate.py /workspace/
 
 USER ${_UID}:${_GID}
